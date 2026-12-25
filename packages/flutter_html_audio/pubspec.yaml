@@ -13,8 +13,8 @@ dependencies:
   html: '>=0.15.0 <1.0.0'
   flutter_html:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
   video_player: '>=2.2.8 <3.0.0'
   chewie_audio: ^1.5.0
 

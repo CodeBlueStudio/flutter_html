@@ -13,37 +13,37 @@ dependencies:
   html: '>=0.15.0 <1.0.0'
   flutter_html:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
   flutter_html_audio:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_audio'
   flutter_html_iframe:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_iframe'
   flutter_html_math:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_math'
   flutter_html_svg:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_svg'
   flutter_html_table:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_table'
   flutter_html_video:
     git:
-      url: 'https://github.com/BojanicSara/flutter_html.git'
-      ref: 'update-dependencies-2026-10'
+      url: 'https://github.com/CodeBlueStudio/flutter_html.git'
+      ref: 'org-urls'
       path: 'packages/flutter_html_video'
 
 dev_dependencies:
